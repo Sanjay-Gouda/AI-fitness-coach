@@ -32,6 +32,8 @@ export default function App() {
   const [workout, setWorkout] = useState(null);
   const [loading, setLoading] = useState(false);
 
+  console.log("TESTING GIT HUB"); // prod fix
+
   const [fontsLoaded] = useFonts({
     Inter_400Regular,
     Inter_600SemiBold,
